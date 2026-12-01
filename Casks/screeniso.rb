@@ -1,6 +1,6 @@
 cask "screeniso" do
-  version "0.1.3"
-  sha256 "38162c8866b38af8420e109809941b2dea827259412fcf8adb3ccdc325c01799"
+  version "0.1.4"
+  sha256 "e2e36e9b4cecea1959e75ea34e779e2eb72a1aba22fc6b40f0a5463826445c1c"
 
   url "https://github.com/mbilo126/screen-iso/releases/download/v#{version}/ScreenISO-#{version}.zip"
   name "ScreenISO"
@@ -24,11 +24,12 @@ cask "screeniso" do
     "~/Library/Logs/ScreenISO",
     "~/Library/Preferences/it.yellowtech.screeniso.plist",
     "~/Library/Screen Savers/ScreenISOSaver.saver",
+    "~/Library/Screen Savers/ScreenISOClawd.saver",
   ]
 
   caveats <<~EOS
-    The SleepDisabled switch installs a sudoers rule in /etc/sudoers.d/screeniso.
-    Remove it from the panel ("Rimuovi regola sudoers") before uninstalling, or run:
+    Coperchio (pmset disablesleep) needs a sudoers rule in /etc/sudoers.d/screeniso.
+    Remove it from the panel (Sistema, "Rimuovi" next to "Regola sudoers") before uninstalling, or run:
       sudo rm /etc/sudoers.d/screeniso
   EOS
 end
