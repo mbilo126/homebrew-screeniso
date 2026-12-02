@@ -1,6 +1,6 @@
 cask "screeniso" do
-  version "0.1.5"
-  sha256 "2b20fa117f460a6bfb247d09962412c0304a9c4bc73674a9a15ff3d7b04d08fa"
+  version "0.2.0"
+  sha256 "f6bd9e621d3026be006c17a7fdef334cfb30243aa490b9a3d69df8a3a995411e"
 
   url "https://github.com/mbilo126/screen-iso/releases/download/v#{version}/ScreenISO-#{version}.zip"
   name "ScreenISO"
@@ -25,6 +25,9 @@ cask "screeniso" do
     "~/Library/Preferences/it.yellowtech.screeniso.plist",
     "~/Library/Screen Savers/ScreenISOSaver.saver",
     "~/Library/Screen Savers/ScreenISOClawd.saver",
+    "~/Library/Screen Savers/ScreenISO-*.saver",
+    "~/Library/Caches/ScreenISO",
+    "~/.claude/skills/screeniso-salvaschermo",
   ]
 
   caveats <<~EOS
