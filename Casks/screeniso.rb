@@ -1,6 +1,6 @@
 cask "screeniso" do
-  version "0.2.0"
-  sha256 "f6bd9e621d3026be006c17a7fdef334cfb30243aa490b9a3d69df8a3a995411e"
+  version "0.2.1"
+  sha256 "94ad4e369fc9dcb1eafe0e466a7aaf7204f9bf79184abeb8959743a8112cd7f1"
 
   url "https://github.com/mbilo126/screen-iso/releases/download/v#{version}/ScreenISO-#{version}.zip"
   name "ScreenISO"
